@@ -13,3 +13,5 @@ A full-stack booking and payment application with backend integration.
 
 ## Status
 Completed
+## Implementation Note
+This repository contains a simplified prototype version of the system to demonstrate structure and core functionality.
